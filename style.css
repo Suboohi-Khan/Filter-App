@@ -1,0 +1,8 @@
+body {  font-family: "Nunito Sans", sans-serif; background: linear-gradient(135deg, #4b79a1, #283e51); padding: 40px; color: white; }
+.card { max-width: 450px; margin: 0 auto; background: white; color: black; padding: 30px; border-radius: 15px; box-shadow: 0 0 20px rgba(0,0,0,0.3); }
+h2 { text-align: center; margin-bottom: 20px; color: #283e51;  font-family: "Nunito Sans", sans-serif;}
+select, button { width: 100%; padding: 12px;  font-family: "Nunito Sans", sans-serif; margin-top: 15px; border-radius: 8px; border: 2px solid #283e51; font-size: 15px; }
+button { background: #283e51; color: white;  font-family: "Nunito Sans", sans-serif; cursor: pointer; transition: 0.3s; font-size: 16px; }
+button:hover { background: #1b2c3c; }
+.result-box { margin-top: 25px; background: #f1f1f1; padding: 20px; border-radius: 10px; }
+.spec { margin: 6px 0; font-size: 16px; } 
